@@ -6,9 +6,10 @@ A request to the framework will be treated like that:
 
 1. Client requests an URL for e.x. **tsfw.localhost/home**
 2. Server takes the request and guide it to the **tsfw_src/framework.php**, here begins the magic
-3. The framework looks up a route in the file **site/settings/routes.json** that matches the URI **/home**
-4. tsFramework invokes the controller given for the route and gets the response from it
-5. It sends the response to the client
+3. The requested domain will be looked up by the tsFramework (in this e.x. **tsfw.localhost**)
+4. The framework looks up a route in the file **site/settings/routes.json** that matches the URI **/home**
+5. tsFramework invokes the controller given for the route and gets the response from it
+6. It sends the response to the client
 
 That's already everything you have to know about it.
 
