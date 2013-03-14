@@ -29,7 +29,7 @@ Insert at the end of the file the following code:
 }
 ```
 
-You have to separate the new entry with a comma (,) from the entry before. The **StaticPageController:getPage** does only look up in the dir **site/temapltes/default/pages** if a file with the key of the route exists, renders it and sends it as response.
+You have to separate the new entry with a comma (,) from the entry before. The **StaticPageController:getPage** does only look up in the dir **site/temapltes/{template specified for the domain}/pages** if a file with the key of the route exists, renders it and sends it as response.
 
 ### 2. Create the HTML file
 Now we've to create the file in the path **site/temapltes/default/pages** and fill it with some content. The filename has to be equal to the name / id of the route: **basic-usage**.html. For e.x. as follows:
