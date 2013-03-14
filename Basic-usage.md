@@ -31,7 +31,6 @@ This takes place in the settings file under **site/settings/domains.json**. This
 		},
 		
 		"tsfw.localhost": {
-			/*"localization": "browser",*/
 			"localization": "en_US",
 			"timezone": "Europe/Zurich",
 			"environment": "dev",
@@ -45,6 +44,8 @@ This takes place in the settings file under **site/settings/domains.json**. This
 The `defaultdomain` defines where requests to domains not specified should be redirected. In this case to `tsfw.example.com`.
 
 The entries in `domains` specify the domains handled by the framework and with which options. You can define the template for your domain with `template`, the default route (start page) with `startroute`, the `environemnt` with the options `live` and `dev` (for development). `timezone` and the `localization`.
+
+If the localization contains the value `browser`. The framework tries to detect the localization from the visitors browser.
 
 Add your domain in this file and specify the options you want for it.
 
