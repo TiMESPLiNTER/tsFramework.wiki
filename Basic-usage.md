@@ -1,4 +1,3 @@
-# Basic usage
 It's very easy to start with the tsFramework. Let's do it together.
 
 ## How the framework works
@@ -12,6 +11,42 @@ A request to the framework will be treated like that:
 6. It sends the response to the client
 
 That's already everything you have to know about it.
+
+## Setup your domain
+The tsFramework can handle different domains with different settings. You can for e.x. load for a domain **example1.com** a different template then for domain **example2.com** or **subdomain.example.com**. So we'll have a look now where to handle which domains should be catched by the framework and how they should be treated.
+
+This takes place in the settings file under **site/settings/domains.json**. This looks alike:
+
+```json
+{
+	"defaultDomain": "tsfw.example.com",
+	
+	"domains": {
+		"tsfw.timesplinter.ch": {
+			"localization": "browser",
+			"timezone": "Europe/Zurich",
+			"environment": "live",
+			"template": "default",
+			"startroute": "/home"
+		},
+		
+		"tsfw.localhost": {
+			/*"localization": "browser",*/
+			"localization": "en_US",
+			"timezone": "Europe/Zurich",
+			"environment": "dev",
+			"template": "default",
+			"startroute": "/home"
+		}
+	}
+}
+```
+
+The `defaultdomain` defines where requests to domains not specified should be redirected. In this case to `tsfw.example.com`.
+
+The entries in `domains` specify the domains handled by the framework and with which options. You can define the template for your domain with `template`, the default route (start page) with `startroute`, the `environemnt` with the options `live` and `dev` (for development). `timezone` and the `localization`.
+
+Add your domain in this file and specify the options you want for it.
 
 ## How to create a static page
 Okay now we want to create our first static page accessable under the route **/basic-usage**. For that we do the following:
