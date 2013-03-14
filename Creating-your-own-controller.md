@@ -1,4 +1,4 @@
-# Own controller?
+## Own controller?
 As you know the tsFramework works with controllers to get the right response for a request to a specific URL or a URL pattern defined in **site/settings/routes.json**.
 
 We know the **StaticPageController** with its **getPage** method which is the simplest implementation you can do.
