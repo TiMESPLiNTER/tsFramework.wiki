@@ -15,27 +15,29 @@ That's already everything you have to know about it.
 ## How to create a static page
 Okay now we want to create our first static page accessable under the route **/basic-usage**. For that we do the following:
 
-<ol class="feature-list">
-    <li>
-        <h4>Create a route entry</h4>
-        <p>Open the file <i>site/settings/routes.json</i> in your favourite editor.</p>
-        <p>Insert at the end of the file the following code:</p>
-        <code>"basic-usage": {
+### 1. Create a route entry
+
+Open the file **site/settings/routes.json** in your favourite editor.
+Insert at the end of the file the following code:
+
+```json
+"basic-usage": {
     "pattern": "/basic-usage",
     "controller": "ch:timesplinter:controller:StaticPageController:getPage",
     "method": "GET"
-}</code>
-        <p>You have to separate the new entry with a comma (,) from the entry before. The <i>StaticPageController:getPage</i> does only look up in the dir <i>site/temapltes/default/pages</i> if a file with the key of the route exists, renders it and sends it as response.</p>
-    </li>
-    <li>
-        <h4>Create the HTML file</h4>
-        <p>Now we've to create the file in the path <i>site/temapltes/default/pages</i> and fill it with some content. For e.x. as follows:</p>
-        <code>&lt;h1>It works&lt;/h1>
-&lt;p>hello world&lt;/p></code>
-    </li>
-    <li>
-        <h4>Et voilà!</h4>
-        <p>That's all. Call the URL <i>tsfw.localhost/basic-usage</i> and it should work. The tsFramework will do the whole bunch of other stuff for you.</p>
-        <p>If you like to know more about the framework and how to work with it please visit the <a href="/advanced">Advanced</a> site.</p>
-    </li>
-</ol>
+}
+```
+
+You have to separate the new entry with a comma (,) from the entry before. The **StaticPageController:getPage** does only look up in the dir **site/temapltes/default/pages** if a file with the key of the route exists, renders it and sends it as response.
+
+### 2. Create the HTML file
+Now we've to create the file in the path **site/temapltes/default/pages** and fill it with some content. For e.x. as follows:
+
+```html
+<h1>It works</h1>
+<p>hello world</p>
+```
+### 3. Et voilà!
+That's all. Call the URL **tsfw.localhost/basic-usage** and it should work. The tsFramework will do the whole bunch of other stuff for you.
+
+If you like to know more about the framework and how to work with it please visit the <a href="/advanced">Advanced</a> site.
