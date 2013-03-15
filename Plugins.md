@@ -18,7 +18,6 @@ class MyPlugin extends FrameworkPlugin {
 
 /* EOF */
 ```
-
 In this class you can now overwrite the hook methods. These are the followings:
 
 * beforeRequestBuilt()
@@ -29,3 +28,5 @@ In this class you can now overwrite the hook methods. These are the followings:
 * afterResponseSent()
 
 On each method you can access the `Core`object with `$this->core` because the `FrameworkPlugin` class is holding a reference for you.
+
+Place the plugin file in **ch\myapp\plugins** the framework will find it on its own if the plugin is activated. If you're done with the plugin you can activate it by inserting the plugin as a new entry into the **site/settings/plugins.json** file. That's all.
