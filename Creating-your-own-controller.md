@@ -44,10 +44,10 @@ class MyController extends FrameworkController {
 	 * @return HttpResponse
 	 */
 	public function samleResponse() {
-		$html = '<!doctype html><html><head><title>Sample response</title></head><body>My first response</body></html>';
+		$html = 'My first response';
 		
 		$headers = array(
-			 'Content-Type' => 'text/html; charset=UTF-8'
+			 'Content-Type' => 'text/plain; charset=UTF-8'
 			,'Content-Language' => $this->core->getLocaleHandler()->getLanguage()
 		);
 		
