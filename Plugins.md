@@ -19,7 +19,7 @@ class MyPlugin extends FrameworkPlugin {
 /* EOF */
 ```
 
-In this class you can now overwrite the hook functions. These are the followings:
+In this class you can now overwrite the hook methods. These are the followings:
 
 * beforeRequestBuilt()
 * afterRequestBuilt()
@@ -28,4 +28,4 @@ In this class you can now overwrite the hook functions. These are the followings
 * beforeResponseSent()
 * afterResponseSent()
 
-On each functions you can access the `Core`object with `$this->core`.
+On each method you can access the `Core`object with `$this->core`.
