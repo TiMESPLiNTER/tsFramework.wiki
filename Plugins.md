@@ -28,4 +28,4 @@ In this class you can now overwrite the hook methods. These are the followings:
 * beforeResponseSent()
 * afterResponseSent()
 
-On each method you can access the `Core`object with `$this->core`.
+On each method you can access the `Core`object with `$this->core` because the `FrameworkPlugin` class is holding a reference for you.
