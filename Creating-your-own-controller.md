@@ -23,6 +23,7 @@ class MyAppController extends FrameworkController {
 
 /* EOF */
 ```
+Save this file under **site/ch/myapp/controller**. And the framework will find it on its own if it has to.
 
 That's already everything you have to do for creating your own controller. But you can't use it to route an URI to that controller because you must have at least one method which returns a `HttpResponse` object. In this object all the response related information is stored (the HTTP return code, headers and of course the response content). So if we implement such a method our controller looks like that:
 
