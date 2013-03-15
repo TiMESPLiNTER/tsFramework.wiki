@@ -27,3 +27,5 @@ In this class you can now overwrite the hook functions. These are the followings
 * afterResponseBuilt()
 * beforeResponseSent()
 * afterResponseSent()
+
+On each functions you can access the `Core`object with `$this->core`.
