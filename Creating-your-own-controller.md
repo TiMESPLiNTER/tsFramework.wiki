@@ -15,7 +15,7 @@ namespace \ch\myapp\controller;
 
 use ch\timesplinter\controller\FrameworkController;
 
-class MyController extends FrameworkController {
+class MyAppController extends FrameworkController {
 	public function __construct(Core $core, HttpRequest $httpRequest, Route $route) {
 		parent::__construct($core, $httpRequest, $route);
 	}
@@ -34,7 +34,7 @@ namespace \ch\myapp\controller;
 use ch\timesplinter\controller\FrameworkController;
 use ch\timesplinter\core\HttpResponse;
 
-class MyController extends FrameworkController {
+class MyAppController extends FrameworkController {
 	public function __construct(Core $core, HttpRequest $httpRequest, Route $route) {
 		parent::__construct($core, $httpRequest, $route);
 	}
