@@ -43,7 +43,7 @@ class MyController extends FrameworkController {
 	 * Puts out "My first response"
 	 * @return HttpResponse
 	 */
-	public function samleResponse() {
+	public function sampleResponse() {
 		$html = 'My first response';
 		
 		$headers = array(
@@ -57,3 +57,17 @@ class MyController extends FrameworkController {
 
 /* EOF */
 ```
+
+That's all. Congratulations you've created your own controller. You can link it in **site/settings/routes.json** now:
+
+```json
+"sampleresponse": {
+	"pattern": "/sample",
+	"controller": "ch:myapp:controller:MyController:sampleResponse",
+	"method": "GET"
+}
+```
+
+If you now invoke **yourdomain.com/sample** you should get "My first response" as answer. Now you can extend your controller with what you want. You can use a DB object, a template engine, loggers, etc.
+
+The only thing you have to respect is the basic constructor and that every method which you want to link in the **routes.json** file has to return an `HttpResponse` object.
