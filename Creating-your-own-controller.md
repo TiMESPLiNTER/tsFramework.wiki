@@ -14,6 +14,9 @@ The tsFramework gives you an abtsract class `FrameworkController` which gives yo
 namespace \ch\myapp\controller;
 
 use ch\timesplinter\controller\FrameworkController;
+use ch\timesplinter\core\Core;
+use ch\timesplinter\core\HttpRequest;
+use ch\timesplinter\core\Route;
 
 class MyAppController extends FrameworkController {
 	public function __construct(Core $core, HttpRequest $httpRequest, Route $route) {
@@ -33,6 +36,9 @@ That's already everything you have to do for creating your own controller. But y
 namespace \ch\myapp\controller;
 
 use ch\timesplinter\controller\FrameworkController;
+use ch\timesplinter\core\Core;
+use ch\timesplinter\core\HttpRequest;
+use ch\timesplinter\core\Route;
 use ch\timesplinter\core\HttpResponse;
 
 class MyAppController extends FrameworkController {
