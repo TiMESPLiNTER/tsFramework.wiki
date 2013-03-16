@@ -30,3 +30,10 @@ In this class you can now overwrite the hook methods. These are the followings:
 On each method you can access the `Core`object with `$this->core` because the `FrameworkPlugin` class is holding a reference for you.
 
 Place the plugin file in **ch\myapp\plugins** the framework will find it on its own if the plugin is activated. If you're done with the development of your plugin you can activate it by inserting the plugin class as a new entry into the **site/settings/plugins.json** file. That's all.
+
+## Own hooks
+You can define your own hooks plugins can use for your module. To call your custom hook in your module add this line of code where the framework should invoke the hook for the loaded plugins:
+
+```php
+$this->core->invokePluginHook('yourHookName');
+```
