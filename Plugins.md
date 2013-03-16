@@ -31,7 +31,7 @@ On each method you can access the `Core`object with `$this->core` because the `F
 
 Place the plugin file in **ch\myapp\plugins** the framework will find it on its own if the plugin is activated. If you're done with the development of your plugin you can activate it by inserting the plugin class as a new entry into the **site/settings/plugins.json** file. That's all.
 
-## Own hooks
+## Own plugin hooks
 You can define your own hooks plugins can use for your module. To call your custom hook in your module add this line of code where the framework should invoke the hook for the loaded plugins:
 
 ```php
