@@ -2,7 +2,7 @@ The following configuration file is a sample for running the tsFramework on a ng
 
 ```nginx
 server {
-       listen   80;
+       listen 80;
        server_name example.com;
 
        access_log /var/log/nginx/tsfw/access.log;
@@ -10,7 +10,7 @@ server {
        root /var/vhosts/example.com/httpdocs;
 
        location / {
-           index  index.php;
+           index index.php;
 
            if (-f $request_filename) {
                break;
@@ -26,7 +26,7 @@ server {
        }
 
        location ~ /\.ht {
-           deny  all;
+           deny all;
        }
 
        location ~ /(libraries|setup/frames|setup/libs) {
