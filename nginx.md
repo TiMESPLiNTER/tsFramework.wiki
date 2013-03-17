@@ -1,11 +1,13 @@
+The following configuration file is a sample for running the tsFramework on a nginx server.
+
 ```nginx
 server {
        listen   80;
-       server_name tsfw.darthvader.ch;
+       server_name example.com;
 
        access_log /var/log/nginx/tsfw/access.log;
        error_log /var/log/nginx/tsfw/error.log;
-       root /var/vhosts/tsfw.darthvader.ch/httpdocs;
+       root /var/vhosts/example.com/httpdocs;
 
        location / {
            index  index.php;
