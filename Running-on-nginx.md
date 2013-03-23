@@ -93,3 +93,15 @@ server {
         }
 }
 ```
+
+You can also include the nginx config file provided by the tsFramework into your server config like this:
+
+```nginx
+server {
+        # general server information here
+
+        # handle php files here (with pool or whatever)
+
+        include /path/to/tsFramework/.nginx;
+}
+```
