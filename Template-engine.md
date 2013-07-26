@@ -7,6 +7,7 @@ The reason why this template engine is that fast is because the given html templ
 The usage of this template engine is very easy.
 
 **Example**
+
 ```php
 <?php
 
@@ -40,6 +41,10 @@ If you store an object or an array in the template engine you can access propert
 In your php file with the template engine do
 
 ```php
+<?php
+
+// ...
+
 $myObject = new stdClass();
 $myObject->test = 'hello world';
 $myObject->nested = new stdClass();
@@ -51,7 +56,11 @@ $myArray = array('color' => 'red', 'animal' => 'Tiger');
 
 $tplVars = array('my_object' => $myObject, 'current_time' => $currentTime, 'my_array' => $myArray);
 
-$templateEngine->render('/path/to/template.html', $tplVars)
+$templateEngine->render('/path/to/template.html', $tplVars);
+
+// ....
+
+/* EOF */
 ```
 
 In your html template to access the two values do
