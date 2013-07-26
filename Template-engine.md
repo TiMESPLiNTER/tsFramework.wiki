@@ -12,7 +12,7 @@ Some default custom tags are provided within the template engine. A documentatio
 ```php 
 $myOptions = array(0 => 'please choose colors', 1 => 'red', 2 => 'blue', 3 => 'green');
 ```
-*__selected__: An array with selected values
+* __selected__: An array with selected values
 ```php 
 $mySelection = array(1, 3);
 ```
