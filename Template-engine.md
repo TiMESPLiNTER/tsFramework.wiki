@@ -8,11 +8,17 @@ Some default custom tags are provided within the template engine. A documentatio
 <?php
 
 $tplVars = array(
-'siteTitle' => 'Hello world',
-'intro' => 'This is a intro text to show how the template engine works!'
+	'siteTitle' => 'Hello world',
+	'intro' => 'This is a intro text to show how the template engine works!'
 );
 
-$tplEgnine = new TemplateEngine(...);
+// Create the template cache object
+$tplCache = new TemplateCache('path/to/cache/dir/', 'templates.cache');
+
+// Instantiate template engine with cache object and namespace for custom tags (tst)
+$tplEgnine = new TemplateEngine($tplCache, 'tst');
+
+// Render html template with $tplVars
 echo $tplEngine->render('/path/to/a/samplefile.html', $tplVars);
 
 /* EOF */
