@@ -32,8 +32,16 @@ echo $tplEngine->render('/path/to/a/samplefile.html', $tplVars);
 
 And your template file looks like that
 ```html
+<!doctype html>
+<html>
+<head>
+<title><tst:text value="siteTitle" /></title>
+</head>
+<body>
 <h1><tst:text value="siteTitle" /></h1>
 <p><tst:text value="intro" /></p>
+</body>
+</html>
 ```
 
 ## Selectors
