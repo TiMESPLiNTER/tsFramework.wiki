@@ -1,4 +1,6 @@
-## Custom tags
+There is a very fast and flexible template engine inside this little framework. It works with custom tags. So you can extend the template engine like you want to.
+
+## Default custom tags
 Some default custom tags are provided within the template engine. A documentation about them follows here.
 
 ### OptionsTag
