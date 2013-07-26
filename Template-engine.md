@@ -8,6 +8,8 @@ The usage of this template engine is very easy.
 
 **Example**
 
+Your php file looks like
+
 ```php
 <?php
 
@@ -26,6 +28,12 @@ $tplEgnine = new TemplateEngine($tplCache, 'tst');
 echo $tplEngine->render('/path/to/a/samplefile.html', $tplVars);
 
 /* EOF */
+```
+
+And your template file looks like that
+```html
+<h1><tst:text value="siteTitle" /></h1>
+<p><tst:text value="intro" /></p>
 ```
 
 ## Selectors
