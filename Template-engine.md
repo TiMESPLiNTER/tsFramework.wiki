@@ -1,7 +1,10 @@
 There is a very fast and flexible template engine inside this little framework. It works with custom tags. So you can extend the template engine like you want to.
 
 ## Basic usage
-### Store data in the template engine
+
+The usage of this template engine is very easy.
+
+### Example
 ```php
 <?php
 
