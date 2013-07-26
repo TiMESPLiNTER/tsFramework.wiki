@@ -9,4 +9,6 @@ Some default custom tags are provided within the template engine. A documentatio
 
 **Parameters**
 * __options__: A key-value pair array.
-```php $myOptions = array(0 => 'please choose color', 1 => 'red', 2 => 'blue');```
+```php 
+$myOptions = array(0 => 'please choose color', 1 => 'red', 2 => 'blue');
+```
