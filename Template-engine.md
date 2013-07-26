@@ -107,3 +107,15 @@ $myOptions = array(0 => 'please choose colors', 1 => 'red', 2 => 'blue', 3 => 'g
 ```php 
 $mySelection = array(1, 3);
 ```
+
+### TextTag
+**Description**
+```html
+<tst:text value="your_text" />
+```
+
+**Parameters**
+* __value__: A variable from the template engine.
+```php 
+$tplVars = array('a_var' => 'hello world');
+```
