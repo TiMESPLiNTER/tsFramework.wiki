@@ -36,13 +36,22 @@ You can select data stored in the template engine with the array key (from examp
 If you store an object or an array in the template engine you can access properties/entries of theme direct in your html template file.
 
 **Example**
+
+In your php file with the template engine do
+
 ```php
 $myObject = new stdClass();
 $myObject->test = 'hello world';
 $myObject->nested = new stdClass();
 $myObject->nested->prop = 'sample';
 
-$tplVars = array('my_object' => $myObject);
+$currentTime = new DateTime();
+
+$myArray = array('color' => 'red', 'animal' => 'Tiger');
+
+$tplVars = array('my_object' => $myObject, 'current_time' => $currentTime, 'my_array' => $myArray);
+
+$templateEngine->render('/path/to/template.html', $tplVars)
 ```
 
 In your html template to access the two values do
@@ -50,6 +59,10 @@ In your html template to access the two values do
 ```html
 <tst:text value="my_object.test" /> <!-- output: hello world -->
 <tst:text value="my_object.nested.prop" /> <!-- output: sample -->
+
+<tst:text value="current_time.timestamp" /> <!-- calls: $currentTime->getTimestamp(), output: 165576979 -->
+
+<tst:text value="my_array.animal" /> <!-- output: Tiger -->
 ```
 
 ## Default custom tags
