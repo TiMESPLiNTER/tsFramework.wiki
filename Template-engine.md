@@ -80,7 +80,6 @@ $templateEngine->render('/path/to/template.html', $tplVars);
 ```
 
 In your html template to access the values do
-
 ```html
 <tst:text value="my_object.test" /> <!-- output: hello world -->
 <tst:text value="my_object.nested.prop" /> <!-- output: sample -->
