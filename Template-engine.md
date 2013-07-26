@@ -3,6 +3,24 @@ There is a very fast and flexible template engine inside this little framework. 
 ## Default custom tags
 Some default custom tags are provided within the template engine. A documentation about them follows here.
 
+**Store data in the template engine**
+```php
+<?php
+
+$tplVars = array(
+'siteTitle' => 'Hello world',
+'intro' => 'This is a intro text to show how the template engine works!'
+);
+
+$tplEgnine = new TemplateEngine(...);
+echo $tplEngine->render('/path/to/a/samplefile.html', $tplVars);
+
+/* EOF */
+```
+
+** Selectors**
+You can select data stored in the template engine 
+
 ### OptionsTag
 **Description**
 ```html
