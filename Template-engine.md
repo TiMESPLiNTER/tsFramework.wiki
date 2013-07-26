@@ -6,7 +6,7 @@ The reason why this template engine is that fast is because the given html templ
 
 The usage of this template engine is very easy.
 
-### Example
+**Example**
 ```php
 <?php
 
@@ -27,8 +27,30 @@ echo $tplEngine->render('/path/to/a/samplefile.html', $tplVars);
 /* EOF */
 ```
 
-### Selectors
-You can select data stored in the template engine 
+## Selectors
+
+### Simple selector
+You can select data stored in the template engine with the array key (from example above: 'siteTitle', 'intro'): `<tst:text value="siteTitle" />`.
+
+### Nested selector
+If you store an object or an array in the template engine you can access properties/entries of theme direct in your html template file.
+
+**Example**
+```php
+$myObject = new stdClass();
+$myObject->test = 'hello world';
+$myObject->nested = new stdClass();
+$myObject->nested->prop = 'sample';
+
+$tplVars = array('my_object' => $myObject);
+```
+
+In your html template to access the two values do
+
+```html
+<tst:text value="my_object.test" /> <!-- output: hello world -->
+<tst:text value="my_object.nested.prop" /> <!-- output: sample -->
+```
 
 ## Default custom tags
 Some default custom tags are provided within the template engine. A documentation about them follows here.
