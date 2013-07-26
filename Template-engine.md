@@ -95,7 +95,7 @@ Some default custom tags are provided within the template engine. A documentatio
 ### OptionsTag
 **Description**
 ```html
-<tst:options options="your_options" [selected="your_selections"] />
+<tst:options options="your_options" selected="your_selections" />
 ```
 
 **Parameters**
