@@ -58,12 +58,12 @@ $tplVars = array('my_object' => $myObject, 'current_time' => $currentTime, 'my_a
 
 $templateEngine->render('/path/to/template.html', $tplVars);
 
-// ....
+// ...
 
 /* EOF */
 ```
 
-In your html template to access the two values do
+In your html template to access the values do
 
 ```html
 <tst:text value="my_object.test" /> <!-- output: hello world -->
