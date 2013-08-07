@@ -3,7 +3,7 @@
 ```php
 <?php 
 
-require_once 'path/to/your/fw_source/framework.php'; 
+require_once '/path/to/your/fw_source/framework.php'; 
 
 /* EOF */
 ```
