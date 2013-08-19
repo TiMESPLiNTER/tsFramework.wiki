@@ -45,4 +45,20 @@ $this->core->invokePluginHook('yourHookName', $param1, $param2);
 /* EOF */
 ```
 
-The two paramters are optional. You can invoke the hook with any number of parameters (even none).
+The two paramters are optional. You can invoke the hook with any number of parameters (even none). For this hook your plugin would look like:
+
+```php
+<?php
+
+namespace ch\myapp\plugins;
+
+use \ch\timesplinter\core\FrameworkPlugin;
+
+class MyPlugin extends FrameworkPlugin {
+	public function yourHookName($param1, $param2) {
+		var_dump($param1, $param2);
+	}
+}
+
+/* EOF */
+```
