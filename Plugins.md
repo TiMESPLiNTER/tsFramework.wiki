@@ -35,5 +35,8 @@ Place the plugin file in **ch\myapp\plugins** the framework will find it on its 
 You can define your own hooks plugins can use for your module. To call your custom hook in your module add this line of code where the framework should invoke the hook for the loaded plugins:
 
 ```php
-$this->core->invokePluginHook('yourHookName');
+$param1 = 'hello world';
+$param2 = 42;
+
+$this->core->invokePluginHook('yourHookName', $param1, $param2);
 ```
