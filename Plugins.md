@@ -44,3 +44,5 @@ $this->core->invokePluginHook('yourHookName', $param1, $param2);
 
 /* EOF */
 ```
+
+The two paramters are optional. You can invoke the hook with any number of parameters (even none).
