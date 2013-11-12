@@ -19,8 +19,6 @@ This takes place in the settings file under **site/settings/domains.json**. This
 
 ```json
 {
-	"defaultDomain": "tsfw.example.com",
-	
 	"domains": {
 		"tsfw.timesplinter.ch": {
 			"localization": "browser",
@@ -40,8 +38,6 @@ This takes place in the settings file under **site/settings/domains.json**. This
 	}
 }
 ```
-
-The `defaultdomain` defines where requests to domains not specified should be redirected. In this case to `tsfw.example.com`.
 
 The entries in `domains` specify the domains handled by the framework and with which options. You can define the template for your domain with `template`, the default route (start page) with `startroute`, the `environemnt` with the options `live` and `dev` (for development). `timezone` and the `localization`.
 
