@@ -62,7 +62,7 @@ class MyAppController extends FrameworkController {
 That's all. Congratulations you've created your own controller. You can link it in **site/settings/routes.json** now:
 
 ```json
-"sampleresponse": {
+"my-route": {
 	"pattern": "/sample",
 	"methods": {
 		"GET": "ch:myapp:controller:MyController:sampleResponse"
@@ -72,4 +72,4 @@ That's all. Congratulations you've created your own controller. You can link it 
 
 If you now invoke **yourdomain.com/sample** you should get "My first response" as answer. Now you can extend your controller with what you want. You can use a DB object, a template engine, loggers, etc.
 
-The only thing you have to respect is the basic constructor and that every method which you want to link in the **routes.json** file has to return an `HttpResponse` object.
+The only thing you have to respect is that every method which you want to link in the **routes.json** file has to return an `HttpResponse` object.
