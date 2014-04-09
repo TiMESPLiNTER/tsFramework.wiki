@@ -19,9 +19,7 @@ use ch\timesplinter\core\HttpRequest;
 use ch\timesplinter\core\Route;
 
 class MyAppController extends FrameworkController {
-	public function __construct(Core $core, HttpRequest $httpRequest, Route $route) {
-		parent::__construct($core, $httpRequest, $route);
-	}
+
 }
 
 /* EOF */
@@ -42,10 +40,6 @@ use ch\timesplinter\core\Route;
 use ch\timesplinter\core\HttpResponse;
 
 class MyAppController extends FrameworkController {
-	public function __construct(Core $core, HttpRequest $httpRequest, Route $route) {
-		parent::__construct($core, $httpRequest, $route);
-	}
-	
 	/**
 	 * Puts out "My first response"
 	 * @return HttpResponse
@@ -70,8 +64,9 @@ That's all. Congratulations you've created your own controller. You can link it 
 ```json
 "sampleresponse": {
 	"pattern": "/sample",
-	"controller": "ch:myapp:controller:MyController:sampleResponse",
-	"method": "GET"
+	"methods": {
+		"GET": "ch:myapp:controller:MyController:sampleResponse"
+	}
 }
 ```
 
