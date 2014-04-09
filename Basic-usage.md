@@ -56,8 +56,9 @@ Insert at the end of the file the following code:
 ```json
 "basic-usage": {
     "pattern": "/basic-usage",
-    "controller": "ch:timesplinter:controller:StaticPageController:getPage",
-    "method": "GET"
+    "methods": {
+        "GET": "ch:timesplinter:controller:StaticPageController:getPage"
+    }
 }
 ```
 
