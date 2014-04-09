@@ -14,4 +14,4 @@ The setup of the framework is very straight forward.
     /* EOF */
     ```
 
-3. Congratulations you just set up the framework with its standard site.
+3. Congratulations! You just set up the framework with its standard site.
