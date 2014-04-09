@@ -6,7 +6,7 @@ We know the **StaticPageController** with its **getPage** method which is the si
 Now you want to have more complex logic done by the controller than only put out a HTML template file or extend the functionality of the **StaticPageController**. So you have to create your own controller and link it in one or more route entry or entries under **methods**. That's what we'll do on this site.
 
 ## Create it!
-The tsFramework gives you an abtsract class `FrameworkController` which gives you the constructor you need for you controller. So if you want to build your own controller for your web application you have to extend it with the basic `FrameworkController` class. This looks alike:
+The tsFramework provides an abtsract class `FrameworkController` which gives you the constructor you need for you controller. So if you want to build your own controller for your web application you have to extend it with the basic `FrameworkController` class. This looks alike:
 
 ```php
 <?php
