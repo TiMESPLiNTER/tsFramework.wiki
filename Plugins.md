@@ -27,7 +27,7 @@ In this class you can now overwrite the hook methods. These are the followings:
 * beforeResponseSent()
 * afterResponseSent()
 
-On each method you can access the `Core`object with `$this->core` because the `FrameworkPlugin` class is holding a reference for you.
+On each method you can access the `Core` object with `$this->core` because the `FrameworkPlugin` class is holding a reference for you.
 
 Place the plugin file in **ch\myapp\plugins** the framework will find it on its own if the plugin is activated. If you're done with the development of your plugin you can activate it by inserting the plugin class as a new entry into the **site/settings/plugins.json** file. That's all.
 
