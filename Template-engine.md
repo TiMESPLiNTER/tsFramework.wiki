@@ -142,5 +142,19 @@ $tplVars = array('a_var' => 'hello world');
 
 **Parameters**
 * __var__: A variable from the template engine.
-* __var__: A variable from the template engine.
-* __var__: A variable from the template engine.
+* __as__: The name how you can access an entry inside the loop
+* __odd-even__: The name for holding `odd` or `even` to check parity inside the loop
+* __first-last__: The name for holding `first` or `ladst` to check for first or last element inside the loop.
+* __grab__: Define how many entries should be grabbed and molded to a new sub array of entries.
+
+```php
+<tst:for var="my_array" as="entry_set" grab="3">
+	<div class="group-of-3">
+	<tst:for var="entry_set" as="entry">
+		<tst:print var="entry" />
+	</tst:for>
+	</div>
+</tst:for>
+```
+
+* __counter__: Holds the current counter state.
