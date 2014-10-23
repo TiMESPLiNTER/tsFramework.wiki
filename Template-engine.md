@@ -119,3 +119,28 @@ $mySelection = array(1, 3);
 ```php 
 $tplVars = array('a_var' => 'hello world');
 ```
+
+### PrintTag
+**Description**
+```html
+<tst:text var="a_var" />
+```
+
+**Parameters**
+* __var__: A variable from the template engine.
+```php 
+$tplVars = array('a_var' => 'hello world');
+```
+
+### ForTag
+**Description**
+```html
+<tst:for var="array" as="entry" [odd-even="var_odd_even" [first-last="var_first_last" [grab="3" [counter="var_counter"]]]]>
+<!-- HTML inside the loop -->
+</tst:for>
+```
+
+**Parameters**
+* __var__: A variable from the template engine.
+* __var__: A variable from the template engine.
+* __var__: A variable from the template engine.
