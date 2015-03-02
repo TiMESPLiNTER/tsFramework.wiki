@@ -1,1 +1,1 @@
-The easiest way ist to clone the [tsFramework example site repo](https://github.com/TiMESPLiNTER/tsFramework-site) run `composer install` and use it as base for your project.
+The easiest way to get started with the tsFramework is to clone the [tsFramework example site repo](https://github.com/TiMESPLiNTER/tsFramework-site) run `composer install` and use it as base for your project.
